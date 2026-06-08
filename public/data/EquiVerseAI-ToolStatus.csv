@@ -1,0 +1,25 @@
+ID,Tool,Category,ToolStatus
+1,ChatGPT,"Generative AI, AI Writing & Productivity, Code & Automate",Clear for Usage
+2,Claude,"Generative AI, AI Writing & Productivity, Code & Automate",Clear for Usage
+3,Gemini,"Generative AI, Create Media, AI Writing & Productivity, Code & Automate",Clear for Usage
+4,Deepseek,"Generative AI, AI Writing & Productivity, Code & Automate",Evaluation Required
+5,Qwen,"Generative AI, AI Writing & Productivity, Code & Automate",Evaluation Required
+6,Grok,"Generative AI, Create Media",Evaluation Required
+7,Microsoft Copilot,"Generative AI, Create Media, AI Writing & Productivity, Code & Automate",Evaluation Required
+8,Kimi,"Generative AI, Create Media, AI Writing & Productivity, Code & Automate",Evaluation Required
+9,Github Copilot,Code & Automate,Clear for Usage
+10,Blackbox,Code & Automate,Evaluation Required
+11,Replit Ghostwriter,Code & Automate,Evaluation Required
+12,Groq,"Generative AI, Code & Automate",Clear for Usage
+13,n8n,Code & Automate,Clear for Usage
+14,Zapier,Code & Automate,Clear for Usage
+15,Power Automate,Code & Automate,Clear for Usage
+16,Perplexity,"Generative AI, AI Writing & Productivity",Evaluation Required
+17,Notion,AI Writing & Productivity,Clear for Usage
+18,Quillbot,AI Writing & Productivity,Clear for Usage
+19,Grammarly,AI Writing & Productivity,Evaluation Required
+20,Parakeet AI,AI Writing & Productivity,Evaluation Required
+21,Remini,Create Media,Evaluation Required
+22,DALL-E,"Generative AI, Create Media",Evaluation Required
+23,Suno.ai,"Generative AI, Create Media",Evaluation Required
+24,Napkin AI,Create Media,Evaluation Required
