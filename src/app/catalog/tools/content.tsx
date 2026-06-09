@@ -163,7 +163,7 @@ function content() {
                   rel="noopener noreferrer"
                   className="text-blue-600 hover:underline dark:text-blue-400 ml-1"
                 >
-                  <h2 className="text-2xl font-bold text-gray-900! dark:text-white! text-center hover:text-blue-500 inline-flex items-center gap-1 hover:underline">
+                  <h2 className="text-2xl font-bold text-blue-800! dark:text-blue-400! underline text-center hover:text-blue-500 inline-flex items-center gap-1 hover:underline">
                     {selectedTool.Tools}
                     <ArrowUpRight className="size-5" />
                   </h2>
